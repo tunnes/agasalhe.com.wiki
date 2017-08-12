@@ -4,14 +4,14 @@
 > **USER CLASS**
 > - [x] ****``GET....:: API/user``****`` .............:: - List all users.``  
 > - [ ] ****``POST...:: API/user``****`` .............:: - Register an user.``
-> - [ ] ****``POST...:: /user/login``****`` .......:: - Returns user authentication.``  
-> - [ ] ****``PUT....:: /user/logout``****`` ......:: - Erase previous authentication.`` 
-> - [x] ****``GET....:: /user/(:num)``****`` ......:: - Displays informed user information.`` 
-> - [ ] ****``PUT....:: /user/(:num)``****`` ......:: - Change user registration.`` 
-> - [ ] ****``GET....:: /user/(:num)/wish``****`` .:: - Return the pending user's wish.`` 
-> - [ ] ****``POST...:: /user/(:num)/wish``****`` .:: - Register an user with.`` 
-> - [ ] ****``DELETE.:: /user/(:num)/wish/item(:num)``****`` .:: - Delete an interest of the user.`` 
-> - [ ] ****``PUT....:: /user/(:num)/wish/item(:num)``****`` .:: - Approving or redusing the wish.`` 
+> - [ ] ****``POST...:: API/user/login``****`` .......:: - Returns user authentication.``  
+> - [ ] ****``PUT....:: API/user/logout``****`` ......:: - Erase previous authentication.`` 
+> - [x] ****``GET....:: API/user/(:num)``****`` ......:: - Displays informed user information.`` 
+> - [ ] ****``PUT....:: API/user/(:num)``****`` ......:: - Change user registration.`` 
+> - [ ] ****``GET....:: API/user/(:num)/wish``****`` .:: - Return the pending user's wish.`` 
+> - [ ] ****``POST...:: API/user/(:num)/wish``****`` .:: - Register an user with.`` 
+> - [ ] ****``DELETE.:: API/user/(:num)/wish/item(:num)``****`` .:: - Delete an interest of the user.`` 
+> - [ ] ****``PUT....:: API/user/(:num)/wish/item(:num)``****`` .:: - Approving or redusing the wish.`` 
 
 USER/ID/ITENTESE/ITEM/ID    
     PUT  -> APROVA OU RECUSA INTERESSE
