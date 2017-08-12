@@ -10,8 +10,8 @@
 > - [ ] ****``PUT....:: API/user/(:num)``****`` ......:: - Change user registration.`` 
 > - [ ] ****``GET....:: API/user/(:num)/wish``****`` .:: - Return the pending user's wish.`` 
 > - [ ] ****``POST...:: API/user/(:num)/wish``****`` .:: - Register an user with.`` 
-> - [ ] ****``DELETE.:: API/user/(:num)/wish``****`` .:: - Delete an interest of the user.`` 
-
+> - [ ] ****``DELETE.:: API/user/(:num)/wish/item(:num)``****`` .:: - Delete an interest of the user.`` 
+> - [ ] ****``PUT....:: API/user/(:num)/wish/item(:num)``****`` .:: - Approving or redusing the wish.`` 
 
 USER/ID/ITENTESE/ITEM/ID    
     PUT  -> APROVA OU RECUSA INTERESSE
