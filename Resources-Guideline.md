@@ -1,7 +1,8 @@
 > ## APPLICATION RESOURCES  
 
 
-> **USER ENTITY**
+> **USER ENTITY**  
+
 > - [x] ****``GET....:: API/user``****` ..:: List all users.`  
 > - [ ] ****``POST...:: API/user``****`` ..:: Register an user.``
 > - [ ] ****``POST...:: API/user/login``****`` ..:: Returns user authentication.``  
@@ -13,7 +14,8 @@
 > - [ ] ****``DELETE.:: API/user/(:num)/wish/item(:num)``****`` .:: Delete an interest.`` 
 > - [ ] ****``PUT....:: API/user/(:num)/wish/item(:num)``****`` .:: Approving/Redusing the wish.`` 
 
-> **ITEM ENTITY**
+> **ITEM ENTITY**  
+
 > - [ ] ****``GET....:: API/item``****` ..:: List all items.`  
 > - [ ] ****``POST...:: API/item``****` ..:: Register an items.`  
 > - [ ] ****``GET....:: API/item/(:num)``****` ..:: Displays informed item information.`  
