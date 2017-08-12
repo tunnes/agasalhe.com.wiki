@@ -2,7 +2,7 @@
 
 
 > **USER CLASS**
-> - [x] ****``GET....:: API/user``****`` .............:: - List all users.``  
+> - [x] ****``GET....:: API/user``****  `List all users.`  
 > - [ ] ****``POST...:: API/user``****`` .............:: - Register an user.``
 > - [ ] ****``POST...:: API/user/login``****`` .......:: - Returns user authentication.``  
 > - [ ] ****``PUT....:: API/user/logout``****`` ......:: - Erase previous authentication.`` 
