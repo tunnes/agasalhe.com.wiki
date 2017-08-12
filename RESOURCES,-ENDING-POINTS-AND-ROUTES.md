@@ -1,22 +1,17 @@
-### RESOURCES
+> ## APPLICATION RESOURCES  
 
-### USER
-> - [x] ****``GET..:: API/user``****`` ........:: - List all users in application.``  
-> - [ ] ****``POST.:: API/user``****`` ........:: - Register an user in application.``
-> - [ ] ****``POST.:: API/user/login``****`` ..:: - Returns user authentication in the application.``  
-> - [ ] ****``PUT..:: API/user/logout``****`` .:: - Erase previous authentication.`` 
-> - [ ] ****``POST.:: API/user/logout``****`` .:: - Erase previous authentication.`` 
-USER/LOGOUT
-    POST -> EFETRUA O LOGOUT
-        
-USER/ID
-    GET  -> LISTA UM USUARIO
-    PUT  -> EDITA UM USUARIO
-    
-USER/ID/ITENTESE
-    GET    -> EXIBE INTERESSES DO USUARIO
-    POST   -> REGISTRA UM INTERESSE DO USUARIO
-    DELETE -> APAGA UM INTERESSE DO USUARIO
+
+> **USER CLASS**
+> - [x] ****``GET....:: API/user``****`` .............:: - List all users.``  
+> - [ ] ****``POST...:: API/user``****`` .............:: - Register an user.``
+> - [ ] ****``POST...:: API/user/login``****`` .......:: - Returns user authentication.``  
+> - [ ] ****``PUT....:: API/user/logout``****`` ......:: - Erase previous authentication.`` 
+> - [x] ****``GET....:: API/user/(:num)``****`` ......:: - Displays informed user information.`` 
+> - [ ] ****``PUT....:: API/user/(:num)``****`` ......:: - Change user registration.`` 
+> - [ ] ****``GET....:: API/user/(:num)/wish``****`` .:: - Return the pending user's wish.`` 
+> - [ ] ****``POST...:: API/user/(:num)/wish``****`` .:: - Register an user with.`` 
+> - [ ] ****``DELETE.:: API/user/(:num)/wish``****`` .:: - Delete an interest of the user.`` 
+
 
 USER/ID/ITENTESE/ITEM/ID    
     PUT  -> APROVA OU RECUSA INTERESSE
