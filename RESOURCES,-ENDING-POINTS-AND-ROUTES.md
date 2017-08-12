@@ -1,12 +1,11 @@
 ### RESOURCES
 
-USER  
-    GET  -> LISTA TODOS USUARIOS        
-    POST -> CADASTRA UM USUARIO
-
-USER/LOGIN
-    POST -> EFETRUA O LOGIN
-
+### USER
+> - [x] ****``GET..:: API/user``****`` ........:: - List all users in application.``  
+> - [ ] ****``POST.:: API/user``****`` ........:: - Register an user in application.``
+> - [ ] ****``POST.:: API/user/login``****`` ..:: - Returns user authentication in the application.``  
+> - [ ] ****``PUT..:: API/user/logout``****`` .:: - Erase previous authentication.`` 
+> - [ ] ****``POST.:: API/user/logout``****`` .:: - Erase previous authentication.`` 
 USER/LOGOUT
     POST -> EFETRUA O LOGOUT
         
@@ -32,3 +31,4 @@ ITEM/ID
     
 ITEM/ID/ITENTESE 
     GET  -> EXIBE INTERESSES DO ITEM    
+***
