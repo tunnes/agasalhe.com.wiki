@@ -4,14 +4,15 @@
 > **USER ENTITY**  
 
 > - [x] ****``GET....:: API/user``****` ..:: List all users.`  
-> - [ ] ****``POST...:: API/user``****`` ..:: Register an user.``
+> - [x] ****``POST...:: API/user``****`` ..:: Register an user.``
 > - [ ] ****``POST...:: API/user/login``****`` ..:: Returns user authentication.``  
 > - [ ] ****``DELETE.:: API/user/logout``****`` ..:: Erase previous authentication.`` 
+> - [x] ****``DELETE.:: API/user/(:num)``****`` ..:: Delete an user in application.`` 
 > - [x] ****``GET....:: API/user/(:num)``****`` ..:: Displays informed user information.`` 
-> - [ ] ****``PUT....:: API/user/(:num)``****`` ..:: Change user registration.`` 
+> - [x] ****``PUT....:: API/user/(:num)``****`` ..:: Change user registration.`` 
 > - [ ] ****``GET....:: API/user/(:num)/wish``****`` .:: Return the pending user's wish.`` 
-> - [ ] ****``POST...:: API/user/(:num)/wish``****`` .:: Register an user with.`` 
-> - [ ] ****``DELETE.:: API/user/(:num)/wish/item(:num)``****`` .:: Delete an interest.`` 
+> - [x] ****``POST...:: API/user/(:num)/wish``****`` .:: Register an user with.`` 
+> - [x] ****``DELETE.:: API/user/(:num)/wish/item(:num)``****`` .:: Delete an interest.`` 
 > - [ ] ****``PUT....:: API/user/(:num)/wish/item(:num)``****`` .:: Approving/Redusing the wish.`` 
 
 > **ITEM ENTITY**  
