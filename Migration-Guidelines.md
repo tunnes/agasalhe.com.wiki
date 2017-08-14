@@ -34,7 +34,7 @@ By default the migration file name must be the name of the database table with t
 ### 
 ### How to use the CLI to migrate the database?
 It's easy devs, inside of the project root, using command prompt you guys might type:
-	index.php tools function parameter
+	php index.php tools function parameter
 ### 
 ** Ahead you can see the list of functions: **
 
