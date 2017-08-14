@@ -15,8 +15,8 @@ Codeigniter uses two classes to accomplish this task.
 
 ### Why use Migrations instead of directly changing the application database?
 
-The advantages are: it is not necessary to have to be writing SQL, since you are writing in pure PHP and it converts later.
-**Version Control:** it is possible to reverse the changes made to an earlier version easily.
+The advantages are: it is not necessary to have to be writing SQL, since you are writing in pure PHP and it converts later.  
+**Version Control:** it is possible to reverse the changes made to an earlier version easily.  
 _Easy sharing of changes in the database_: with the migration files we can upgrade our local databases without problems, just by running them.
 
 ### What's database seedings? 
@@ -36,7 +36,7 @@ By default the migration file name must be the name of the database table with t
 It's easy devs, inside of the project root, using command prompt you guys might type:
 	index.php tools function parameter
 ### 
-**Ahead you can see the list of functions: **
+** Ahead you can see the list of functions: **
 
 | FUNCTION  | DESCRICAO                                                               | PARAMETER               | EXAMPLE                                  |
 |-----------|-------------------------------------------------------------------------|-------------------------|------------------------------------------|
