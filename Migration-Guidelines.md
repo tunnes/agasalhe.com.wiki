@@ -38,7 +38,7 @@ It's easy devs, inside of the project root, using command prompt you guys might 
 ### 
 ** Ahead you can see the list of functions: **
 
-| FUNCTION  | DESCRICAO                                                               | PARAMETER               | EXAMPLE                                  |
+| FUNCTION  | DESCRIPTION                                                               | PARAMETER               | EXAMPLE                                  |
 |-----------|-------------------------------------------------------------------------|-------------------------|------------------------------------------|
 | message   | prints a message of hello world.                                        | Name                    | php index.php tools message "Tarcisio"   |
 | help      | Helps to know how the function works.                                   | Name                    | php index.php tools help                 |
