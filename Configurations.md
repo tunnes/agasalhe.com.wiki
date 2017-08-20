@@ -1,4 +1,4 @@
-> ## Initializing
+ ## Initializing
 > **Requirements**  
 > To start the development or to simply use the project it is necessary to be using the ubuntu operating system and have **`PHP~>5.3`**, **`composer~>1.3`**, and **`mysql-ctl`** any version.
 >    
