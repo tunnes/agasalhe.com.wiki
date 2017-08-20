@@ -4,25 +4,16 @@
 > **Codeigniter Restserver with JWT**  
 > In controller you need to use the inheritance of **REST_Controller** and in your methods you need named with an HTTP Method in suffix like **`authenticate_post ()`** or **`index_get ()`**, is important cause withou this suffix the route dont find the action in your controller.  
 >
-> [**`authenticate_post()`**](https://github.com/tunnes/agasalhe.com/blob/master/application/controllers/API/User.php)  
->There are several ways to use it JWT but following the flow of our application the query for the authentication route firing action.  
+> **`set_auth($data)`** and **`get_auth($token)`**  
+> Consider that **`$data`** receives a user or anything that wanted to encrypt, It will query the database and if the credentials are valid you will return a token with the user encrypted by the application key and other just use decrypt and have back an array with the encrypted information that obviously receives the token provided in the request header, 
 >
-> **`set_auth($data)`**  
-> Consider that **`$data`** receives a user or anything that wanted to encrypt, It will query the database and if the credentials are valid you will return a token with the user encrypted by the application key,
+> **`verify_authentication()`** and **`verify_parameter($parameter_string)`**  
+> This function check header token and checks if it is valid otherwise it kills the request and returns **401 Code** to the client we use some this auxiliary function in the user's controller. verify parameter function that checks whether the query parameter is valid or not at the opposite end of the query killing the request and returning **400 Code**  
 >
-> **`get_auth($token)`**  
-> This function just use decrypt and have back an array with the encrypted information that obviously receives the token provided in the request header, 
+> Note that much of the error is handled by library resources making it much easier to develop Focus on the scope of the project.
 >
-> **`verify_authentication()`**  
-> This function check header token and checks if it is valid otherwise it kills the request and returns **HTTP_UNAUTHORIZED** to the client we use some this auxiliary function in the user's controller.  
+> ## User routes  
 >
-> **`verify_parameter($parameter_string)`**   
-> This function that checks whether the query parameter is valid or not at the opposite end of the query killing the request and returning **HTTP_BAD_REQUEST**, Note that much of the error is handled by library resources making it much easier to develop Focus on the scope of the project.
-
-
-
-> **USER ENTITY**  
-
 > - [x] ****``GET....:: API/user``****` ..:: List all users.`  
 > - [x] ****``POST...:: API/user``****`` ..:: Register an user.``
 > - [x] ****``POST...:: API/user/login``****`` ..:: Returns user authentication.``  
@@ -33,9 +24,9 @@
 > - [x] ****``POST...:: API/user/(:num)/wish``****`` .:: Register an user with.`` 
 > - [x] ****``DELETE.:: API/user/(:num)/wish/item(:num)``****`` .:: Delete an interest.`` 
 > - [ ] ****``PUT....:: API/user/(:num)/wish/item(:num)``****`` .:: Approving/Redusing the wish.`` 
-
-> **ITEM ENTITY**  
-
+>
+> ## Item routes  
+>
 > - [ ] ****``GET....:: API/item``****` ..:: List all items.`  
 > - [ ] ****``POST...:: API/item``****` ..:: Register an items.`  
 > - [ ] ****``GET....:: API/item/(:num)``****` ..:: Displays informed item information.`  
