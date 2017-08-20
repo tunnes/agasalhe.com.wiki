@@ -1,4 +1,6 @@
 > ## APPLICATION RESOURCES  
+> In order to use the benefits of the REST architecture in our application (there are many), we needed resources that unfortunately were not available natively in the CodeIgniter framework, so we chose to use a third-party library [**`codeigniter-restserver`**](https://github.com/chriskacerguis) created by [**`@chriskacerguis`**](https://github.com/chriskacerguis) and other contributors, documentation of its use is available from codeigniter-restserver/documentation, german In order to make our application viable following the stateless pattern of the architecture used and other security issues it was necessary to use [**`JsonWebToken`**](https://jwt.io/), below we will cover some modifications and functions generated from these librarys that
+
 
 
 > **USER ENTITY**  
