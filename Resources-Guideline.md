@@ -1,7 +1,7 @@
 > ## Application Resources  
 > In order to use the benefits of the REST architecture in our application (there are many), we needed resources that unfortunately were not available natively in the CodeIgniter framework, so we chose to use a third-party library [**`codeigniter-restserver`**](https://github.com/chriskacerguis) created by [**`@chriskacerguis`**](https://github.com/chriskacerguis) and other contributors, documentation of its use is available from codeigniter-restserver/documentation, german In order to make our application viable following the stateless pattern of the architecture used and other security issues it was necessary to use [**`JsonWebToken`**](https://jwt.io/), below we will cover some modifications and functions generated from these librarys that.
 >   
-> **Codeigniter Restserver with JWT**  
+> ## JWT with Codeigniter Restserver   
 > In controller you need to use the inheritance of **REST_Controller** and in your methods you need named with an HTTP Method in suffix like **`authenticate_post ()`** or **`index_get ()`**, is important cause withou this suffix the route dont find the action in your controller.  
 >
 > **`set_auth($data)`** and **`get_auth($token)`**  
