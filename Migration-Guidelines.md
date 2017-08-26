@@ -47,7 +47,7 @@ It's easy devs, inside of the project root, using command prompt you guys might 
 | seeder    | Creates a new seed file.                                                | seed file name          | php index.php tools seeder "UsersSeeder" |
 | seed      | Runs a specific seed file.                                              | seed file name          | php index.php tools seed "UsersSeeder"   |
   
-[Click here to learn more about how to create migrations](http://avenir.ro/the-migrations-in-codeigniter-or-how-to-have-a-git-for-your-database-part-2-of-3-alter-tables-with-migrations-in-codeigniter/ "Create your own migrations")
+[Click here to learn more about how to create migrations](http://avenir.ro/the-migrations-in-codeigniter-or-how-to-have-a-git-for-your-database-part-2-of-3-alter-tables-with-migrations-in-codeigniter/ "Create your own migrations")         
 [Click here to learn more about how to use faker library for seeding](https://github.com/fzaninotto/Faker)
 ### Observations
 > Please use this PR as a template for the next PR, its structure is very simple and very necessary, so we get a better control of what goes into the master branch soon as well as **you should authorize the code in the PR**.
